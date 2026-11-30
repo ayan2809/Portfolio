@@ -1,7 +1,7 @@
 {
   "meta": {
     "synced_at": "2026-11-30",
-    "vault_commit": "e401517",
+    "vault_commit": "15c8097",
     "resume_builds": 59,
     "counts": {
       "achievements": 34,
@@ -136,7 +136,7 @@
       "role_id": 2,
       "org": "JPMorgan Chase & Co.",
       "occurred_on": "2026-07",
-      "bullet": "Implemented features for the agentic operating memory behind Chase's multi-agent AI assistant: a Java Spring Boot service serving PII-masked customer context, piloted with ~1,000 employee beta testers",
+      "bullet": "Implemented features for the agentic operating memory behind Chase's multi-agent AI assistant: a Java Spring Boot service serving PII-masked customer context, now rolled out to 25% of its user base",
       "impact": 4,
       "scope": "customers",
       "skills": [
@@ -160,6 +160,19 @@
           "period": null,
           "is_derived": false,
           "summary": "employee beta testers (internal pilot of the Chase AI agent): 1,000 users"
+        },
+        {
+          "name": "share of the Chase AI assistant's user base in the production rollout",
+          "category": "adoption",
+          "unit": "%",
+          "baseline": null,
+          "final": 25,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "share of the Chase AI assistant's user base in the production rollout: 25 %"
         }
       ]
     },

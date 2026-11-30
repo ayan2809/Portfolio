@@ -28,8 +28,8 @@ export const cases = [
     project: 2,
     role: 'Software Engineer II',
     figures: [
+      { v: '25%', l: 'of the Chase AI assistant\'s users, after a ~1,000-employee pilot', a: 13 },
       { v: '30→12 ms', l: 'p90 latency, REST → gRPC', a: 15 },
-      { v: '~1,000', l: 'employee beta testers in the pilot', a: 13 },
       { v: '5', l: 'environments, dev through prod', a: 17 },
     ],
   },
