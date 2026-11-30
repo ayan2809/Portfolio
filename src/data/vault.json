@@ -1,0 +1,1486 @@
+{
+  "meta": {
+    "synced_at": "2026-11-03",
+    "vault_commit": "e401517",
+    "resume_builds": 59,
+    "counts": {
+      "achievements": 31,
+      "skills": 80,
+      "projects": 6
+    }
+  },
+  "profile": {
+    "name": "Ayan Sadhukhan",
+    "email": "ayansadhukhan28@gmail.com",
+    "location": "Bangalore, India",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ayan-sadhukhan/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ayan2809"
+      },
+      {
+        "label": "LeetCode",
+        "url": "https://leetcode.com/eZZoP/"
+      }
+    ]
+  },
+  "roles": [
+    {
+      "id": 2,
+      "title": "Software Engineer II",
+      "type": "full-time",
+      "start": "2026-02",
+      "end": null,
+      "location": "Bangalore, India",
+      "org": "JPMorgan Chase & Co."
+    },
+    {
+      "id": 1,
+      "title": "Software Engineer",
+      "type": "full-time",
+      "start": "2023-06",
+      "end": "2026-01",
+      "location": "Bangalore, India",
+      "org": "JPMorgan Chase & Co."
+    },
+    {
+      "id": 3,
+      "title": "Software Engineer Intern",
+      "type": "internship",
+      "start": "2023-02",
+      "end": "2023-05",
+      "location": "Bangalore, India",
+      "org": "JPMorgan Chase & Co."
+    }
+  ],
+  "projects": [
+    {
+      "id": 2,
+      "name": "Agentic Operating Memory",
+      "kind": "work",
+      "url": null,
+      "summary": "Agentic operating memory for the Chase AI agent: session, conversation and profile-context APIs",
+      "start": "2026-01",
+      "end": null,
+      "org": "JPMorgan Chase & Co."
+    },
+    {
+      "id": 8,
+      "name": "Galileo Guardrails",
+      "kind": "work",
+      "url": null,
+      "summary": "Onboarding the Galileo AI guardrails platform into the firm with the Galileo team",
+      "start": "2025-08",
+      "end": "2025-12",
+      "org": "JPMorgan Chase & Co."
+    },
+    {
+      "id": 7,
+      "name": "RAG Content Search Service",
+      "kind": "work",
+      "url": null,
+      "summary": "RAG-based generative AI search service behind the chase.com search bar (18M customers), built in FastAPI behind a search orchestrator, answering with citations, the matching section of a page or PDF, or a generated answer. Kickoff to production (Jul 2025), supported until Dec 2025",
+      "start": "2024-10",
+      "end": "2025-12",
+      "org": "JPMorgan Chase & Co."
+    },
+    {
+      "id": 6,
+      "name": "Infrastructure Migration: Terraform to CloudFormation",
+      "kind": "work",
+      "url": null,
+      "summary": "Moved the service from Terraform to the firm's internal environment-as-code framework, a wrapper over AWS CloudFormation templates",
+      "start": "2024-04",
+      "end": "2024-10",
+      "org": "JPMorgan Chase & Co."
+    },
+    {
+      "id": 5,
+      "name": "FAQ Search",
+      "kind": "work",
+      "url": null,
+      "summary": "FAQ search, from proof of concept to general availability",
+      "start": "2023-02",
+      "end": "2024-04",
+      "org": "JPMorgan Chase & Co."
+    },
+    {
+      "id": 1,
+      "name": "QuesGen",
+      "kind": "hackathon",
+      "url": "https://github.com/ayan2809/EduHelper",
+      "summary": "Web app that auto-generates self-assessment questions for students after an online class",
+      "start": "2022-01",
+      "end": "2022-04",
+      "org": null
+    }
+  ],
+  "achievements": [
+    {
+      "id": 13,
+      "project_id": 2,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-07",
+      "bullet": "Implemented features for the agentic operating memory behind Chase's multi-agent AI assistant: a Java Spring Boot service serving PII-masked customer context, piloted with ~1,000 employee beta testers",
+      "impact": 4,
+      "scope": "customers",
+      "skills": [
+        "AI Agents",
+        "Context Engineering",
+        "Java",
+        "PII Masking",
+        "REST APIs",
+        "Spring Boot"
+      ],
+      "metrics": [
+        {
+          "name": "employee beta testers (internal pilot of the Chase AI agent)",
+          "category": "adoption",
+          "unit": "users",
+          "baseline": null,
+          "final": 1000,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "employee beta testers (internal pilot of the Chase AI agent): 1,000 users"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "project_id": null,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-09",
+      "bullet": "Covered the team lead's duties (Apr–Sep 2025) for 5 developers, a PM, an agile lead and QA: led product discussions, refined stories, led SLA incident response and drove tech-debt work",
+      "impact": 4,
+      "scope": "team",
+      "skills": [
+        "Mentoring",
+        "Requirements Gathering",
+        "Technical Leadership"
+      ],
+      "metrics": [
+        {
+          "name": "developers on the team (plus 1 PM, 1 agile lead, 1 QA)",
+          "category": "scale",
+          "unit": "developers",
+          "baseline": null,
+          "final": 5,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "developers on the team (plus 1 PM, 1 agile lead, 1 QA): 5 developers"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "project_id": 7,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Owned a RAG search service for 18M chase.com customers (1.5–2M requests/day) end to end while covering for the team lead: wrote its API contract and low-level design, built it in FastAPI; 300 ms p90",
+      "impact": 4,
+      "scope": "customers",
+      "skills": [
+        "Contract-First API Design",
+        "FastAPI",
+        "Generative AI",
+        "LLMs",
+        "OpenSearch",
+        "Python",
+        "RAG",
+        "REST APIs",
+        "Technical Leadership"
+      ],
+      "metrics": [
+        {
+          "name": "chase.com customers served from the main search bar",
+          "category": "scale",
+          "unit": "customers",
+          "baseline": null,
+          "final": 18000000,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "chase.com customers served from the main search bar: 18,000,000 customers"
+        },
+        {
+          "name": "p90 response latency (citation and section modes)",
+          "category": "latency",
+          "unit": "ms",
+          "baseline": null,
+          "final": 300,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": false,
+          "summary": "p90 response latency (citation and section modes): 300 ms"
+        },
+        {
+          "name": "generated-answer latency (upper end of 1–1.5 s)",
+          "category": "latency",
+          "unit": "ms",
+          "baseline": null,
+          "final": 1500,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": false,
+          "summary": "generated-answer latency (upper end of 1–1.5 s): 1,500 ms"
+        },
+        {
+          "name": "p95 response latency (upper end of 350–400 ms)",
+          "category": "latency",
+          "unit": "ms",
+          "baseline": null,
+          "final": 400,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": false,
+          "summary": "p95 response latency (upper end of 350–400 ms): 400 ms"
+        },
+        {
+          "name": "content search requests (lower end of 1.5–2M)",
+          "category": "scale",
+          "unit": "requests",
+          "baseline": null,
+          "final": 1500000,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": "per-day",
+          "is_derived": false,
+          "summary": "content search requests (lower end of 1.5–2M): 1,500,000 requests per-day"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "project_id": 5,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2024-04",
+      "bullet": "Designed parts of FAQ Search's offline processing and built features across three Spring Boot and Flask search microservices that replaced a $200K/year vendor product for 18M+ users (~4M requests/day)",
+      "impact": 4,
+      "scope": "customers",
+      "skills": [
+        "FastAPI",
+        "Flask",
+        "Java",
+        "OpenSearch",
+        "Python",
+        "REST APIs",
+        "Spring Boot",
+        "Vector Search"
+      ],
+      "metrics": [
+        {
+          "name": "users served by the systems",
+          "category": "scale",
+          "unit": "users",
+          "baseline": null,
+          "final": 18000000,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "users served by the systems: 18,000,000 users"
+        },
+        {
+          "name": "legacy vendor product cost replaced",
+          "category": "cost",
+          "unit": "USD",
+          "baseline": null,
+          "final": null,
+          "delta_abs": -200000,
+          "delta_pct": null,
+          "better_when": "lower",
+          "period": "per-year",
+          "is_derived": false,
+          "summary": "legacy vendor product cost replaced: -200,000 USD per-year"
+        },
+        {
+          "name": "Search Orchestrator requests routed to FAQ Search (seen on Datadog)",
+          "category": "scale",
+          "unit": "requests",
+          "baseline": null,
+          "final": 4000000,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": "per-day",
+          "is_derived": false,
+          "summary": "Search Orchestrator requests routed to FAQ Search (seen on Datadog): 4,000,000 requests per-day"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "project_id": 2,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Implemented features on its memory layers: Redis for short-term session memory and Cassandra for storage",
+      "impact": 3,
+      "scope": "org",
+      "skills": [
+        "Cassandra",
+        "Context Engineering",
+        "Redis"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 15,
+      "project_id": 2,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Solely built the service's gRPC interface alongside its REST API in one codebase, cutting p90 response latency from 30 ms over REST to 12 ms over gRPC",
+      "impact": 3,
+      "scope": "team",
+      "skills": [
+        "gRPC",
+        "Java",
+        "Protocol Buffers",
+        "REST APIs",
+        "Spring Boot"
+      ],
+      "metrics": [
+        {
+          "name": "p90 response latency, REST vs gRPC",
+          "category": "latency",
+          "unit": "ms",
+          "baseline": 30,
+          "final": 12,
+          "delta_abs": -18,
+          "delta_pct": -60,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": true,
+          "summary": "p90 response latency, REST vs gRPC: 30 → 12 ms (-60%) [computed]"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "project_id": null,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-07",
+      "bullet": "Set up CI/CD pipelines in Spinnaker for every new service, with blue-green releases and automated functional tests across environments, enabling zero-downtime rollouts",
+      "impact": 3,
+      "scope": "team",
+      "skills": [
+        "Automated Testing",
+        "CI/CD",
+        "Spinnaker"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 25,
+      "project_id": 8,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-12",
+      "bullet": "Partnered with the Galileo team to onboard its AI guardrails platform into the firm, bringing it onto the team's Amazon EKS cluster",
+      "impact": 3,
+      "scope": "team",
+      "skills": [
+        "Amazon EKS",
+        "AWS"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 11,
+      "project_id": null,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-09",
+      "bullet": "Led resolution of 5–6 P3 and a couple of major P2 production incidents within SLA while covering the team lead, restoring key monitoring streams and metric pipelines with cross-functional teams",
+      "impact": 3,
+      "scope": "org",
+      "skills": [
+        "Observability"
+      ],
+      "metrics": [
+        {
+          "name": "P3 incidents handled (lower end of 5–6)",
+          "category": "reliability",
+          "unit": "incidents",
+          "baseline": null,
+          "final": 5,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "P3 incidents handled (lower end of 5–6): 5 incidents"
+        },
+        {
+          "name": "major P2 incidents handled (a couple)",
+          "category": "reliability",
+          "unit": "incidents",
+          "baseline": null,
+          "final": 2,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "major P2 incidents handled (a couple): 2 incidents"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "project_id": 5,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-08",
+      "bullet": "Owned the RCA and fix of a FAQ Search OpenSearch indexing failure that had affected production for about 3–4 months after a content change, resolved by changing embedding dimensions",
+      "impact": 3,
+      "scope": "customers",
+      "skills": [
+        "Embeddings",
+        "OpenSearch",
+        "Vector Search"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 3,
+      "project_id": 7,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Designed the service's first ETL pipelines (AWS Lambda, Step Functions, OpenSearch), replacing manual indexing with cron-scheduled runs that scrape and embed web and PDF content; halved, then eliminated, downtime",
+      "impact": 3,
+      "scope": "org",
+      "skills": [
+        "Amazon S3",
+        "AWS",
+        "AWS Lambda",
+        "AWS Step Functions",
+        "Embeddings",
+        "ETL",
+        "Generative AI",
+        "OpenSearch",
+        "Python",
+        "RAG",
+        "Web Scraping"
+      ],
+      "metrics": [
+        {
+          "name": "indexing downtime",
+          "category": "reliability",
+          "unit": "%",
+          "baseline": null,
+          "final": null,
+          "delta_abs": null,
+          "delta_pct": -50,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": false,
+          "summary": "indexing downtime: (-50%)"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "project_id": 7,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Cut indexing and data-availability latency 5x, from 25 to 5 minutes, with concurrent, threaded execution in AWS Lambda, plus a config-driven framework to onboard new websites and PDFs",
+      "impact": 3,
+      "scope": "team",
+      "skills": [
+        "AWS",
+        "AWS Lambda",
+        "Concurrency",
+        "ETL",
+        "Generative AI",
+        "OpenSearch",
+        "RAG",
+        "Web Scraping"
+      ],
+      "metrics": [
+        {
+          "name": "indexing and data availability latency",
+          "category": "time",
+          "unit": "minutes",
+          "baseline": 25,
+          "final": 5,
+          "delta_abs": -20,
+          "delta_pct": -80,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": true,
+          "summary": "indexing and data availability latency: 25 → 5 minutes (-80%) [computed]"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "project_id": 7,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Prototyped an internal React demo UI with AI-assisted development to showcase the RAG content search service to product leaders, engineering teams and other lines of business",
+      "impact": 3,
+      "scope": "org",
+      "skills": [
+        "AI-Assisted Development",
+        "Generative AI",
+        "JavaScript",
+        "RAG",
+        "React"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 36,
+      "project_id": 7,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Packaged the ML team's RAG code for an Amazon EKS pod, importing it without its full dependency set to shrink the image, then rolled the service out to production gradually at small traffic percentages",
+      "impact": 3,
+      "scope": "customers",
+      "skills": [
+        "Amazon EKS",
+        "Docker",
+        "Python",
+        "RAG"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 24,
+      "project_id": 6,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2024-10",
+      "bullet": "Set up service infra (Amazon EKS, Route 53, NLB/ALB, OpenSearch, Lambda) from the team's existing design; migrated it with the team lead from Terraform to an internal AWS CloudFormation framework, zero downtime",
+      "impact": 3,
+      "scope": "team",
+      "skills": [
+        "Amazon EKS",
+        "Amazon Route 53",
+        "AWS",
+        "AWS CloudFormation",
+        "AWS Lambda",
+        "Elastic Load Balancing",
+        "Environment as Code",
+        "Infrastructure as Code",
+        "Kubernetes",
+        "OpenSearch",
+        "Terraform"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 23,
+      "project_id": 5,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2024-04",
+      "bullet": "Built the Python proofs of concept and project skeleton for FAQ search, then helped take it to production (Dec 2023) and GA (Apr 2024)",
+      "impact": 3,
+      "scope": "customers",
+      "skills": [
+        "Python"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 30,
+      "project_id": 5,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2024-04",
+      "bullet": "Contributed to semantic retrieval on vector search for the FAQ Search, Search Orchestrator and Autosuggestions services, enabling contextual ranking, similarity search and fuzzy intent matching",
+      "impact": 3,
+      "scope": "customers",
+      "skills": [
+        "Python",
+        "Vector Search"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 12,
+      "project_id": 1,
+      "role_id": null,
+      "org": null,
+      "occurred_on": "2022-04",
+      "bullet": "Built QuesGen, a Flask and PyTorch app that auto-generates 4 question types (MCQ, paraphrase, boolean, FAQ) for student self-assessment; won 2 hackathons",
+      "impact": 3,
+      "scope": "public",
+      "skills": [
+        "Flask",
+        "NLP",
+        "NLTK",
+        "Python",
+        "PyTorch"
+      ],
+      "metrics": [
+        {
+          "name": "question types generated",
+          "category": "scale",
+          "unit": "question types",
+          "baseline": null,
+          "final": 4,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "question types generated: 4 question types"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "project_id": null,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Ran Gremlin chaos tests that took down database and cluster nodes to validate failover of production services, and walked the chaos testing team through resiliency testing for our services",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Chaos Engineering",
+        "Gremlin"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 16,
+      "project_id": 2,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Implemented features contract-first against the team's published API contract, writing most of the code with AI assistants (Claude, GitHub Copilot)",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "AI-Assisted Development",
+        "Claude",
+        "Contract-First API Design",
+        "GitHub Copilot"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 17,
+      "project_id": 2,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Shipped the service through dev, test, UAT, pre-prod and prod, backed by unit, Karate, integration, acceptance and end-to-end test suites",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Automated Testing",
+        "CI/CD",
+        "Karate"
+      ],
+      "metrics": [
+        {
+          "name": "deployment environments",
+          "category": "scale",
+          "unit": "environments",
+          "baseline": null,
+          "final": 5,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "deployment environments: 5 environments"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "project_id": 2,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Ran the service on Amazon EKS behind Route 53 and Envoy routing, with health endpoints that gate traffic on downstream status and Splunk, Dynatrace and Datadog monitoring",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Amazon EKS",
+        "Amazon Route 53",
+        "AWS",
+        "Datadog",
+        "Dynatrace",
+        "Envoy",
+        "Health Checks",
+        "Observability",
+        "Splunk"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 22,
+      "project_id": null,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Mentored a team of 8 first-year students from partner colleges in Figma prototyping through a 50-team JPMorgan Chase hackathon, guiding them to a final product pitch",
+      "impact": 2,
+      "scope": "public",
+      "skills": [
+        "Figma",
+        "Mentoring"
+      ],
+      "metrics": [
+        {
+          "name": "students mentored",
+          "category": "scale",
+          "unit": "students",
+          "baseline": null,
+          "final": 8,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "students mentored: 8 students"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "project_id": 2,
+      "role_id": 2,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-10",
+      "bullet": "Built a small internal UI to demo the agentic operating memory's session, conversation and context APIs",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "AI-Assisted Development"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 28,
+      "project_id": null,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2026-01",
+      "bullet": "Mentored and onboarded new joiners, including two junior engineers, through system walkthroughs, code reviews and learning plans, bringing one up to speed within ~2 months",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Mentoring"
+      ],
+      "metrics": [
+        {
+          "name": "junior engineers mentored",
+          "category": "scale",
+          "unit": "engineers",
+          "baseline": null,
+          "final": 2,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "junior engineers mentored: 2 engineers"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "project_id": 7,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Tuned backend services for high-throughput read/write workloads with batching, parallel execution, query tuning and cache-friendly access patterns for low-latency reads",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Caching",
+        "Concurrency",
+        "Query Optimization"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 9,
+      "project_id": null,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Improved observability with Splunk, Datadog and Dynatrace for RCA tracking, with metrics broken down by region, namespace and availability zone",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Datadog",
+        "Dynatrace",
+        "Observability",
+        "Splunk"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 34,
+      "project_id": null,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Tested the ML team's models and GenAI prompts for FAQ and Content Search on production, test and analytics data, alternating with leads; fed gaps back to the ML team to unblock API design",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Generative AI",
+        "LLM Evaluation"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 37,
+      "project_id": 7,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2025-07",
+      "bullet": "Gathered requirements from the product team and tested the RAG service against its evaluation documents, feeding needed changes, including prompts, back to the ML team",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Generative AI",
+        "LLM Evaluation",
+        "RAG",
+        "Requirements Gathering"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 7,
+      "project_id": 6,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2024-10",
+      "bullet": "Deployed and operated Dockerized backend services on Kubernetes (Amazon EKS) with HPA autoscaling and resource quotas",
+      "impact": 2,
+      "scope": "team",
+      "skills": [
+        "Amazon EKS",
+        "Autoscaling",
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "metrics": []
+    },
+    {
+      "id": 2,
+      "project_id": 5,
+      "role_id": 1,
+      "org": "JPMorgan Chase & Co.",
+      "occurred_on": "2023-12",
+      "bullet": "Implemented service-level abstractions that expose structured and unstructured data through clean, secure APIs aligned with downstream consumer requirements",
+      "impact": 2,
+      "scope": "org",
+      "skills": [
+        "Data Modeling",
+        "REST APIs",
+        "Secure API Design"
+      ],
+      "metrics": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI Agents",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "AI-Assisted Development",
+      "category": "practice",
+      "level": "working",
+      "evidence": 3
+    },
+    {
+      "name": "Amazon ECS",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Amazon EKS",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 5
+    },
+    {
+      "name": "Amazon Route 53",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Amazon S3",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Amazon VPC",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Automated Testing",
+      "category": "practice",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Autoscaling",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "AWS",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 6
+    },
+    {
+      "name": "AWS CloudFormation",
+      "category": "devops",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "AWS Lambda",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 3
+    },
+    {
+      "name": "AWS Step Functions",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "C++",
+      "category": "language",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Caching",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Cassandra",
+      "category": "database",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Chaos Engineering",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "CI/CD",
+      "category": "devops",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Claude",
+      "category": "tool",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Concurrency",
+      "category": "practice",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Context Engineering",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Contract-First API Design",
+      "category": "practice",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Conversational AI",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "CSS",
+      "category": "language",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Data Modeling",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Datadog",
+      "category": "tool",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Distributed Systems",
+      "category": "practice",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Docker",
+      "category": "devops",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Dynatrace",
+      "category": "tool",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Elastic Load Balancing",
+      "category": "cloud",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Embeddings",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Environment as Code",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Envoy",
+      "category": "devops",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "ETL",
+      "category": "data",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "FAISS",
+      "category": "database",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "FastAPI",
+      "category": "framework",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Figma",
+      "category": "tool",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Flask",
+      "category": "framework",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Generative AI",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 6
+    },
+    {
+      "name": "GitHub Copilot",
+      "category": "tool",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Gremlin",
+      "category": "tool",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "gRPC",
+      "category": "framework",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Health Checks",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "HTML",
+      "category": "language",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Infrastructure as Code",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Java",
+      "category": "language",
+      "level": "working",
+      "evidence": 3
+    },
+    {
+      "name": "JavaScript",
+      "category": "language",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Jenkins",
+      "category": "devops",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Kafka",
+      "category": "data",
+      "level": "learning",
+      "evidence": 0
+    },
+    {
+      "name": "Karate",
+      "category": "tool",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Kubernetes",
+      "category": "devops",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "LLM Evaluation",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "LLM-as-a-Judge",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "LLMs",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Mentoring",
+      "category": "practice",
+      "level": "working",
+      "evidence": 3
+    },
+    {
+      "name": "NLP",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "NLTK",
+      "category": "framework",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "NumPy",
+      "category": "data",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Observability",
+      "category": "practice",
+      "level": "working",
+      "evidence": 3
+    },
+    {
+      "name": "OpenSearch",
+      "category": "database",
+      "level": "working",
+      "evidence": 6
+    },
+    {
+      "name": "Pandas",
+      "category": "data",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "PII Masking",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Protocol Buffers",
+      "category": "tool",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Python",
+      "category": "language",
+      "level": "working",
+      "evidence": 7
+    },
+    {
+      "name": "PyTorch",
+      "category": "framework",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Query Optimization",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "RAG",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 6
+    },
+    {
+      "name": "React",
+      "category": "framework",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Redis",
+      "category": "database",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Requirements Gathering",
+      "category": "practice",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "REST APIs",
+      "category": "practice",
+      "level": "working",
+      "evidence": 5
+    },
+    {
+      "name": "Secure API Design",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Spinnaker",
+      "category": "devops",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Splunk",
+      "category": "tool",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Spring Boot",
+      "category": "framework",
+      "level": "working",
+      "evidence": 3
+    },
+    {
+      "name": "SQL",
+      "category": "language",
+      "level": "working",
+      "evidence": 0
+    },
+    {
+      "name": "Technical Leadership",
+      "category": "practice",
+      "level": "working",
+      "evidence": 2
+    },
+    {
+      "name": "Terraform",
+      "category": "devops",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Vector Search",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 3
+    },
+    {
+      "name": "Web Scraping",
+      "category": "data",
+      "level": "working",
+      "evidence": 2
+    }
+  ],
+  "credentials": [
+    {
+      "kind": "certification",
+      "name": "Claude Certified Associate – Foundations",
+      "org": "Anthropic",
+      "start": null,
+      "end": "2026-10",
+      "url": "https://www.credly.com/badges/a6a4fbf3-7dcf-449b-89fa-b6dc4c40bb7b/public_url",
+      "details": {}
+    },
+    {
+      "kind": "certification",
+      "name": "AWS Certified Machine Learning – Specialty",
+      "org": "Amazon Web Services",
+      "start": null,
+      "end": "2025-10",
+      "url": "https://www.credly.com/badges/6cac266e-214b-4ceb-bc1c-f3369fa26ab2/linked_in_profile",
+      "details": {}
+    },
+    {
+      "kind": "certification",
+      "name": "AWS Certified Developer – Associate",
+      "org": "Amazon Web Services",
+      "start": null,
+      "end": "2025-04",
+      "url": "https://www.credly.com/badges/24f898ed-ebc2-49bd-b13e-2d6ee880285b/linked_in_profile",
+      "details": {}
+    },
+    {
+      "kind": "certification",
+      "name": "AWS Certified Solutions Architect – Associate",
+      "org": "Amazon Web Services",
+      "start": null,
+      "end": "2025-03",
+      "url": "https://www.credly.com/badges/7127b9df-79e7-49b7-bc82-d3f85bc88468/linked_in_profile",
+      "details": {}
+    },
+    {
+      "kind": "degree",
+      "name": "Bachelor of Engineering, Computer Science",
+      "org": "Vellore Institute of Technology",
+      "start": "2019-06",
+      "end": "2023-07",
+      "url": null,
+      "details": {
+        "CGPA": "9.01/10"
+      }
+    },
+    {
+      "kind": "award",
+      "name": "Mentee, Amazon Machine Learning Summer School 2022 (selected from 20,000+ applicants)",
+      "org": "Amazon",
+      "start": null,
+      "end": "2022-07",
+      "url": "https://www.linkedin.com/posts/ayan-sadhukhan_machinelearning-ml-amazon-activity-6947493895840681984-g9CB",
+      "details": {}
+    },
+    {
+      "kind": "award",
+      "name": "Hackatra Winner (300+ teams), ₹20,000 prize for QuesGen",
+      "org": null,
+      "start": null,
+      "end": "2022-05",
+      "url": "https://devpost.com/software/genz-ed",
+      "details": {}
+    },
+    {
+      "kind": "award",
+      "name": "Hack36 Winner (500+ teams), ₹30,000 prize for QuesGen",
+      "org": null,
+      "start": null,
+      "end": "2022-04",
+      "url": "https://drive.google.com/file/d/1eFXjipAE7SxXSs2Jrk_JlvIBV6KFJ-Q6/view?usp=sharing",
+      "details": {}
+    },
+    {
+      "kind": "award",
+      "name": "Innerve 6.0 Runner-Up (1,000+ teams), ₹50,000 prize for QuesGen",
+      "org": null,
+      "start": null,
+      "end": "2022-04",
+      "url": "https://drive.google.com/file/d/1fZ1GdM5a5ohoqHALXoUD8MZFK9RWaILW/view?usp=sharing",
+      "details": {}
+    }
+  ]
+}

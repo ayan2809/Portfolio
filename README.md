@@ -1,87 +1,53 @@
-# Ayan Sadhukhan | Senior Backend Engineer Portfolio (v3)
+# Ayan Sadhukhan · Portfolio (v4)
 
-Welcome to the source repository for my personal portfolio website, version 3. This project is a highly advanced, performance-optimized Single Page Application (SPA) built without heavy frontend frameworks (no React, Vue, or Tailwind) to demonstrate complete mastery over the DOM, WebGL, and modern browser APIs.
+**Live:** [https://d1j3ndwdltz090.cloudfront.net](https://d1j3ndwdltz090.cloudfront.net)
 
-## 🚀 Live Demo
-[https://d1j3ndwdltz090.cloudfront.net](https://d1j3ndwdltz090.cloudfront.net)
+My personal site. The work history, metrics, skills and credentials on it are not hand-written:
+they are exported from my **Resume-as-Code vault** (a git-versioned SQLite database of everything
+I've done at work) and rendered into static HTML at build time. When the vault changes, one
+command re-syncs the site.
 
-## 🧠 Architectural Philosophy
-This portfolio is engineered with the same rigor applied to backend distributed systems: **Clarity over cleverness, and performance above all.**
+```text
+Resume-as-code/vault.db ──npm run sync──► src/data/vault.json ──vite build──► dist/ (static HTML)
+                                          src/data/site.js     (curation: order, copy, Daybook)
+```
 
-The entire experience is driven by pure HTML5, highly customized CSS variables (with Light/Dark modes), and Vanilla JavaScript modules bundled by Vite. It focuses on achieving perfect Lighthouse scores without sacrificing rich, interactive 3D aesthetics.
+## Commands
 
-## ✨ Core Features
+```bash
+npm install
+npm run sync      # export the public part of ../Resume-as-code/vault.db → src/data/vault.json
+npm run dev       # http://localhost:5173 (reloads when src/data or src/render change)
+npm run build     # static site in dist/
+npm run deploy    # build → S3 (ayan-portfolio-2025) → CloudFront invalidation (E3JC2YI40HK2O1)
+```
 
-### 1. WebGL "Cluster" Visualization (Three.js Hero)
-A lightweight Three.js scene renders a 3D node graph conceptually representing a distributed Kubernetes cluster.
-- Features a Bloom post-processing pass (`EffectComposer`) for realistic neon glows.
-- Custom raycasting enables a pure HTML/CSS tooltip to perfectly track 3D nodes as the mouse hovers over them, displaying mock system telemetry.
-- Automatically degrades gracefully via `@media (prefers-reduced-motion)` and halts the `requestAnimationFrame` loop on `visibilitychange` to save battery.
+`VAULT_DB=/path/to/vault.db npm run sync` reads a vault somewhere else. `vault.json` is committed,
+so building does not need the vault.
 
-### 2. The "Data Pipeline" Scroll Flow
-A continuous flow of data guides the user down the page.
-- A complex absolute SVG `<path>` weaves through the Experience, Skills, and Projects sections.
-- Vanilla JS and `IntersectionObserver` animate the `stroke-dashoffset` in real-time, perfectly synced with the scroll position.
-- Glowing SVG `<circle>` packets dynamically travel down the path using `getPointAtLength`.
+## How it fits together
 
-### 3. The "Quake-Style" Terminal Emulator Overlay
-A hidden, fully functional Command Line Interface built directly into the DOM.
-- **Trigger:** Drops down from the top of the screen when pressing **` (Backtick)** or **Ctrl+K**.
-- **Commands:** Supports a custom parser for `help`, `theme --toggle`, `cat resume.txt`, `fetch leetcode`, and `status`.
-- **Styling:** Authentically styled with animated CRT scanline linear gradients, a blinking block cursor, and command history navigation (Up/Down arrows).
+| Path | What it does |
+|---|---|
+| `scripts/sync-vault.mjs` | Reads the vault with `node:sqlite` (read-only). Exports the profile without the phone number, roles, projects, **active** achievements with their metrics and skills, skills with an evidence count, and credentials. Raw notes, metric source text, open questions, drafts, hidden rows and resume builds never leave the vault, and the script refuses to write if the phone number would leak. |
+| `src/data/vault.json` | The export (committed). |
+| `src/data/site.js` | Curation only: which achievements go in the hero and the case studies, the key figures (each tied to an achievement id), Daybook, Resume as Code, project links, skill-group order and badge images. The build fails if it references an achievement that isn't active in the vault. |
+| `src/render/index.js` | Fills the `<!--@slot-->` and `{{token}}` placeholders in `index.html` with HTML. It runs in Node through the Vite plugin in `vite.config.js`, so the shipped page works without JavaScript and is indexable. |
+| `src/main.js` | Progressive enhancement: theme, mobile nav, reveal on scroll, the hero "receipt" carousel, live GitHub repos (with a static fallback), copy-email, and the terminal. |
+| `src/styles/main.css` | Design tokens on `:root` with a dark theme under `[data-theme='dark']`, and an editorial layout: Instrument Serif, Inter and JetBrains Mono. |
+| `scripts/deploy.sh` | Uploads hashed assets as `immutable`, media for 1 day and `index.html` as `no-cache`, deletes stale files, invalidates CloudFront, waits, and smoke-checks the URL. It also refuses to deploy if the phone number is in `dist/`. |
 
-### 4. Client-Side Telemetry Dashboard (SVG Sparklines)
-Located in the Skills section, it dynamically tracks my open-source impact without relying on bulky charting libraries like Chart.js.
-- Fetches live data from the GitHub API (`api.github.com/users/ayan2809/repos`).
-- Aggregates `stargazers_count` and `size`, then generates smooth Catmull-Rom approximated quadratic bezier SVG curves (`Q`) on the fly.
-- Implements `sessionStorage` caching with a 1-hour TTL to prevent rate limiting.
+## The terminal
 
-### 5. Seamless Light/Dark Theme Interpolation
-A custom dynamic theme system controlled by `localStorage` and `window.matchMedia`.
-- Changing themes swaps root variables (`--bg-primary`, `--text-primary`), preserving the custom indigo/cyan accent gradients.
-- A global `--transition-colors` ensures a smooth 400ms crossfade across the entire UI.
+Press <kbd>`</kbd>, <kbd>Ctrl</kbd>+<kbd>K</kbd>, or the `>_` button. It queries the same vault
+export: `find grpc`, `show 15`, `ls projects`, `stats`, `open daybook`, `bio -v`, `help`.
 
-## 🛠️ Tech Stack & Build System
+## Hosting
 
-| Layer | Technology | Details |
-|---|---|---|
-| **Bundler** | Vite | Dev server, HMR, highly optimized production rollups |
-| **Markup** | Vanilla HTML5 | Single `index.html` structure |
-| **Styling** | Vanilla CSS | Single `main.css` file |
-| **Interactivity** | Vanilla JS | Single `main.js` (ES Module) |
-| **3D Engine** | Three.js | Node cluster visualization |
-| **Hosting (Target)**| AWS S3 + CloudFront | Configured for static bucket hosting with CDN |
+S3 static website bucket `ayan-portfolio-2025` (ap-south-1) behind CloudFront distribution
+`E3JC2YI40HK2O1` (`cloudfront-config.json`, `bucket-policy.json`). Unknown paths fall back to
+`index.html`.
 
-## 📦 Local Development Setup
+## Contact
 
-To run this project locally, you only need Node.js installed.
-
-1. **Clone the repository:**
-   ```bash
-   git clone git@github.com:ayan2809/Portfolio.git
-   cd Portfolio
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   # This will only install Vite, Three.js, and build tools
-   npm install
-   ```
-
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-   The site will be available instantly at `http://localhost:5173`.
-
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
-   This will output a highly minified vanilla HTML/CSS/JS bundle into the `/dist` directory, ready to be deployed to any static host like S3, Vercel, or Netlify.
-
-## 🤝 Contact
-Feel free to reach out if you have any questions about the architecture or implementation details!
-- **Email:** ayansadhukhan28@gmail.com
-- **LinkedIn:** [Ayan Sadhukhan](https://www.linkedin.com/in/ayansadhukhan/)
-- **GitHub:** [@ayan2809](https://github.com/ayan2809)
+ayansadhukhan28@gmail.com · [LinkedIn](https://www.linkedin.com/in/ayan-sadhukhan/) · [GitHub](https://github.com/ayan2809)
