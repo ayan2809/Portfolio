@@ -63,6 +63,39 @@ export const drishti = {
 // The page's chapters, in order. `videos` are episode numbers from the list above.
 export const chapters = [
   {
+    id: 'impact',
+    label: 'Why it matters',
+    title: 'From visiting every desk to reading one report.',
+    videos: [],
+    compare: {
+      before: {
+        title: 'Today: the instructor checks every desk',
+        steps: [
+          'Walk to each of 100 desks, one at a time',
+          'Lean in and trace every wire by eye, about twelve connections per circuit',
+          'Find a dangerous connection only on reaching that desk',
+          'Score each circuit against the rubric by hand',
+        ],
+      },
+      after: {
+        title: 'With Drishti: the instructor checks what was flagged',
+        steps: [
+          'Each student photographs their finished circuit',
+          'Dangers open the report with a red banner, before any points',
+          'Every requirement is marked present, missing, wrong or unsure, with the reason and a close-up crop',
+          'The instructor reviews only what Drishti flagged, and helps the students who need it',
+        ],
+      },
+    },
+    body: [
+      'Picture an instructor with a class of 100 students. To assess the circuit experiment, they walk to every desk, lean in and follow each student\'s wires by eye. Is the sensor powered? Is its signal on an analog pin? Is the relay on the pin the code uses? Is the pump in the relay\'s loop? That is about twelve connections per circuit, a hundred times over, and most of that time goes into confirming circuits that are already fine.',
+      '**Drishti turns that inspection into a report.** Each student photographs their circuit, and the instructor gets one report per student. Anything dangerous is flagged at the top. Every requirement is marked present, missing, wrong or unsure, with the reason and a close-up crop of the pins in question. The score shows which metrics are decided and which are waiting for the instructor. **The instructor\'s job shifts from inspecting every circuit to checking what was flagged**, which cuts the time spent assessing and gives it back to teaching the students who are stuck, with the report pointing at exactly which wire to look at.',
+      '**The same check in every classroom.** The rules are fixed code, so the same wiring gets the same result for every student, whoever is grading and whichever school it is. Wire colour is never held against anyone, and every circuit gets a written report instead of a judgement made in passing. For an organisation running vocational education in 15,000+ schools, that consistency matters as much as the time saved.',
+      '**Safety first.** A 9 V battery wired into the Arduino\'s 5 V side, or a shorted supply, can damage the board. Drishti checks for these before anything else and puts them at the very top of the report.',
+      'Drishti is built to be careful, so while its image stages are still improving, it sends every photo to the instructor anyway (see Where it stands). As it gets surer, the share of work it hands back to the instructor shrinks to what genuinely needs a person.',
+    ],
+  },
+  {
     id: 'circuit',
     label: 'The circuit',
     title: 'An automatic plant waterer, seen from a phone.',

@@ -85,6 +85,18 @@ function rubric(rows) {
           </figure>`;
 }
 
+function compare({ before, after }) {
+  const col = (side, cls) => `
+            <div class="compare-col compare-col--${cls}">
+              <p class="compare-head">${esc(side.title)}</p>
+              <ol>${side.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+            </div>`;
+  return `
+          <div class="compare" role="group" aria-label="Assessing a class with and without Drishti">${col(before, 'before')}
+            <span class="compare-arrow" aria-hidden="true">→</span>${col(after, 'after')}
+          </div>`;
+}
+
 function chapter(c, i) {
   const vids = c.videos.length ? `
           <aside class="ch-videos" aria-label="Episodes for this section">
@@ -99,6 +111,7 @@ function chapter(c, i) {
         </header>
         <div class="ch-grid${vids ? '' : ' ch-grid--solo'}">
           <div class="ch-body prose reveal">
+            ${c.compare ? compare(c.compare) : ''}
             ${c.diagram ? pipeline() : ''}
             ${c.body.map(prose).join('\n            ')}
             ${c.table ? table(c.table) : ''}
