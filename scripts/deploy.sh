@@ -37,8 +37,8 @@ aws s3 cp dist/ "s3://$BUCKET/" --recursive --exclude "*" \
   --include "favicon.svg" --include "og-image.png" --include "robots.txt" \
   --cache-control "public, max-age=86400" --only-show-errors
 
-echo "→ Uploading index.html (always revalidate)"
-aws s3 cp dist/index.html "s3://$BUCKET/index.html" \
+echo "→ Uploading HTML pages (always revalidate)"
+aws s3 cp dist/ "s3://$BUCKET/" --recursive --exclude "*" --include "*.html" \
   --content-type "text/html; charset=utf-8" --cache-control "no-cache" --only-show-errors
 
 echo "→ Removing files that are no longer in the build"

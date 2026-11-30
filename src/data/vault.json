@@ -1,12 +1,12 @@
 {
   "meta": {
-    "synced_at": "2026-11-03",
+    "synced_at": "2026-11-30",
     "vault_commit": "e401517",
     "resume_builds": 59,
     "counts": {
-      "achievements": 31,
-      "skills": 80,
-      "projects": 6
+      "achievements": 34,
+      "skills": 87,
+      "projects": 7
     }
   },
   "profile": {
@@ -58,6 +58,16 @@
     }
   ],
   "projects": [
+    {
+      "id": 4,
+      "name": "Drishti",
+      "kind": "community",
+      "url": null,
+      "summary": "JPMorgan Chase CSR project under the Force for Good program, with Lend A Hand India (15,000+ schools, 20+ states)",
+      "start": "2026-04",
+      "end": null,
+      "org": null
+    },
     {
       "id": 2,
       "name": "Agentic Operating Memory",
@@ -381,6 +391,121 @@
       ]
     },
     {
+      "id": 20,
+      "project_id": 4,
+      "role_id": null,
+      "org": null,
+      "occurred_on": "2026-10",
+      "bullet": "Fine-tuned YOLO12m-seg on hand-outlined circuit photos, raising parts detected on 30 unseen photos from 59 to 195 of 210, and paired it with a DeepLabV3+ wire tracer (0.85 skeleton F1, held-out)",
+      "impact": 3,
+      "scope": "public",
+      "skills": [
+        "Computer Vision",
+        "DeepLabV3+",
+        "Image Segmentation",
+        "Object Detection",
+        "Python",
+        "YOLO"
+      ],
+      "metrics": [
+        {
+          "name": "YOLO12m-seg mask mAP50-95 (validation, epoch 55)",
+          "category": "quality",
+          "unit": "mAP",
+          "baseline": null,
+          "final": 0.942,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "YOLO12m-seg mask mAP50-95 (validation, epoch 55): 0.942 mAP"
+        },
+        {
+          "name": "wire skeleton F1 (fair held-out photos)",
+          "category": "quality",
+          "unit": "F1",
+          "baseline": null,
+          "final": 0.854,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "wire skeleton F1 (fair held-out photos): 0.854 F1"
+        },
+        {
+          "name": "parts detected exactly once on 30 unseen photos (of 210)",
+          "category": "quality",
+          "unit": "parts",
+          "baseline": 59,
+          "final": 195,
+          "delta_abs": 136,
+          "delta_pct": 230.5,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": true,
+          "summary": "parts detected exactly once on 30 unseen photos (of 210): 59 → 195 parts (+230.5%) [computed]"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "project_id": 4,
+      "role_id": null,
+      "org": null,
+      "occurred_on": "2026-10",
+      "bullet": "Designed fail-safe grading where an open-weight Gemma 4 model can only add doubt (alone, it echoed the assignment's pin in 40/40 photos); rules caught 67/67 seeded faults with 0/22 false alarms",
+      "impact": 3,
+      "scope": "public",
+      "skills": [
+        "Gemma 4 (open-weight)",
+        "Human-in-the-Loop",
+        "Python"
+      ],
+      "metrics": [
+        {
+          "name": "seeded wiring faults caught (sealed test)",
+          "category": "quality",
+          "unit": "%",
+          "baseline": null,
+          "final": 100,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "seeded wiring faults caught (sealed test): 100 %"
+        },
+        {
+          "name": "correct circuits wrongly failed (263 dev photos)",
+          "category": "quality",
+          "unit": "circuits",
+          "baseline": null,
+          "final": 0,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": false,
+          "summary": "correct circuits wrongly failed (263 dev photos): 0 circuits"
+        },
+        {
+          "name": "photos where Gemma 4 alone reported the assignment's pin (D13) instead of the photo's (~D6)",
+          "category": "other",
+          "unit": "photos",
+          "baseline": null,
+          "final": 40,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "lower",
+          "period": null,
+          "is_derived": false,
+          "summary": "photos where Gemma 4 alone reported the assignment's pin (D13) instead of the photo's (~D6): 40 photos"
+        }
+      ]
+    },
+    {
       "id": 32,
       "project_id": null,
       "role_id": 2,
@@ -395,6 +520,34 @@
         "Spinnaker"
       ],
       "metrics": []
+    },
+    {
+      "id": 21,
+      "project_id": 4,
+      "role_id": null,
+      "org": null,
+      "occurred_on": "2026-04",
+      "bullet": "Solely owned the mechatronics track of a 10-person JPMorgan Chase Force for Good team, automating circuit-experiment assessment for Lend A Hand India, an NGO in 15,000+ schools across 20+ states",
+      "impact": 3,
+      "scope": "public",
+      "skills": [
+        "Computer Vision"
+      ],
+      "metrics": [
+        {
+          "name": "schools reached by the NGO",
+          "category": "scale",
+          "unit": "schools",
+          "baseline": null,
+          "final": 15000,
+          "delta_abs": null,
+          "delta_pct": null,
+          "better_when": "higher",
+          "period": null,
+          "is_derived": false,
+          "summary": "schools reached by the NGO: 15,000 schools"
+        }
+      ]
     },
     {
       "id": 25,
@@ -1032,6 +1185,12 @@
       "evidence": 1
     },
     {
+      "name": "Computer Vision",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 2
+    },
+    {
       "name": "Concurrency",
       "category": "practice",
       "level": "working",
@@ -1072,6 +1231,12 @@
       "category": "tool",
       "level": "working",
       "evidence": 2
+    },
+    {
+      "name": "DeepLabV3+",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
     },
     {
       "name": "Distributed Systems",
@@ -1146,6 +1311,12 @@
       "evidence": 2
     },
     {
+      "name": "Gemma 4 (open-weight)",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
+    },
+    {
       "name": "Generative AI",
       "category": "ai-ml",
       "level": "working",
@@ -1180,6 +1351,18 @@
       "category": "language",
       "level": "working",
       "evidence": 0
+    },
+    {
+      "name": "Human-in-the-Loop",
+      "category": "practice",
+      "level": "working",
+      "evidence": 1
+    },
+    {
+      "name": "Image Segmentation",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
     },
     {
       "name": "Infrastructure as Code",
@@ -1266,6 +1449,12 @@
       "evidence": 0
     },
     {
+      "name": "Object Detection",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
+    },
+    {
       "name": "Observability",
       "category": "practice",
       "level": "working",
@@ -1299,7 +1488,7 @@
       "name": "Python",
       "category": "language",
       "level": "working",
-      "evidence": 7
+      "evidence": 9
     },
     {
       "name": "PyTorch",
@@ -1396,6 +1585,12 @@
       "category": "data",
       "level": "working",
       "evidence": 2
+    },
+    {
+      "name": "YOLO",
+      "category": "ai-ml",
+      "level": "working",
+      "evidence": 1
     }
   ],
   "credentials": [

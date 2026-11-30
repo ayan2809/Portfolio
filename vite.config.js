@@ -1,7 +1,16 @@
 import { defineConfig } from 'vite';
+import { resolve } from 'node:path';
 
-// Renders the vault-driven sections of index.html at build (and dev) time, so the shipped
-// page is plain HTML. In dev, edits to src/data or src/render trigger a full reload.
+// Renders the vault-driven sections of each page at build (and dev) time, so the shipped
+// pages are plain HTML. In dev, edits to src/data or src/render trigger a full reload.
+//   index.html          → src/render/index.js    renderSections()
+//   drishti/index.html  → src/render/drishti.js  renderDrishti()
+// The build-time imports are literal so Vite's config bundler can resolve them.
+const PAGES = {
+  'drishti/index.html': ['/src/render/drishti.js', () => import('./src/render/drishti.js'), 'renderDrishti'],
+  'index.html': ['/src/render/index.js', () => import('./src/render/index.js'), 'renderSections'],
+};
+
 const vaultRender = () => {
   let server = null;
   return {
@@ -11,11 +20,12 @@ const vaultRender = () => {
     },
     transformIndexHtml: {
       order: 'pre',
-      async handler(html) {
-        const mod = server
-          ? await server.ssrLoadModule('/src/render/index.js')
-          : await import('./src/render/index.js');
-        return mod.renderSections(html);
+      async handler(html, ctx) {
+        const file = (ctx.filename || ctx.path || '').replace(/\\/g, '/');
+        const key = Object.keys(PAGES).find((k) => file.endsWith(`/${k}`)) || 'index.html';
+        const [devPath, load, fn] = PAGES[key];
+        const mod = server ? await server.ssrLoadModule(devPath) : await load();
+        return mod[fn](html);
       },
     },
     handleHotUpdate({ file, server: s }) {
@@ -33,5 +43,11 @@ export default defineConfig({
   build: {
     target: 'es2020',
     cssCodeSplit: false,
+    rollupOptions: {
+      input: {
+        main: resolve(import.meta.dirname, 'index.html'),
+        drishti: resolve(import.meta.dirname, 'drishti/index.html'),
+      },
+    },
   },
 });

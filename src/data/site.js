@@ -3,6 +3,8 @@
 // show, in what order, and adds things the vault doesn't hold (Daybook, links, copy).
 // Every `a:` below is an achievement id in the vault; the build fails if one is missing.
 
+import { playlist as drishtiPlaylist } from './drishti.js';
+
 export const site = {
   url: 'https://d1j3ndwdltz090.cloudfront.net',
   title: 'Ayan Sadhukhan · Software Engineer, Backend & AI Systems',
@@ -29,6 +31,17 @@ export const cases = [
       { v: '30→12 ms', l: 'p90 latency, REST → gRPC', a: 15 },
       { v: '~1,000', l: 'employee beta testers in the pilot', a: 13 },
       { v: '5', l: 'environments, dev through prod', a: 17 },
+    ],
+  },
+  {
+    // NGO project: shown, but its code is private (see CODE_PRIVATE_PROJECTS in sync-vault.mjs).
+    project: 4,
+    role: 'Force for Good · sole owner, mechatronics track',
+    page: { href: '/drishti/', label: 'Read how Drishti works' },
+    video: { href: drishtiPlaylist, label: 'Watch the 19-part series' },
+    figures: [
+      { v: '59→195', l: 'parts detected on 30 unseen photos (of 210)', a: 20 },
+      { v: '67/67', l: 'seeded wiring faults caught, 0 false alarms', a: 29 },
     ],
   },
   { project: 8, role: 'Software Engineer', figures: [] },
@@ -102,7 +115,7 @@ export const daybook = {
 };
 
 // Vault projects shown as cards next to Daybook, with links the vault doesn't hold.
-// Only projects with a PUBLIC repo or page belong here (private/NGO work is excluded at sync).
+// Only projects with a PUBLIC repo or page belong here (Drishti is shown under Work: its code is private).
 export const sideProjects = [
   {
     project: 1,

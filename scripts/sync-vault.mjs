@@ -7,12 +7,15 @@
 // What leaves the vault: profile (no phone), roles, projects, ACTIVE achievements with their
 // metrics and skills, skills with an evidence count, credentials. What never leaves: phone
 // number, raw notes, metric source_text, open questions, drafts, hidden rows, resume builds,
-// and anything belonging to a project in PRIVATE_PROJECTS (not cleared to be made public).
+// anything belonging to a project in PRIVATE_PROJECTS (not cleared to be made public), and the
+// URL of any project in CODE_PRIVATE_PROJECTS (shown on the site, but its code stays private).
 
 // Projects that must never appear on the public site, with everything that belongs only to them.
-// Drishti: NGO project (Lend A Hand India); not allowed to be made public.
-const PRIVATE_PROJECTS = new Set(['Drishti']);
-const PRIVATE_ORGS = new Set(['Lend A Hand India']);
+const PRIVATE_PROJECTS = new Set([]);
+const PRIVATE_ORGS = new Set([]);
+// Projects that may be shown, but whose code may not: no repo or code URL ever leaves the vault.
+// Drishti: NGO project (Lend A Hand India), cleared to be showcased through its demo videos only.
+const CODE_PRIVATE_PROJECTS = new Set(['Drishti']);
 // The output is committed, so `npm run build` works on any machine without the vault.
 
 import { DatabaseSync } from 'node:sqlite';
@@ -61,7 +64,9 @@ const projects = all(`
   LEFT JOIN roles r ON r.id = p.role_id
   LEFT JOIN organizations o ON o.id = r.org_id
   ORDER BY COALESCE(p.start_date, '9999') DESC`).map((x) => ({
-  ...x, url: blank(x.url), start: blank(x.start), end: blank(x.end), org: blank(x.org),
+  ...x,
+  url: CODE_PRIVATE_PROJECTS.has(x.name) ? null : blank(x.url),
+  start: blank(x.start), end: blank(x.end), org: blank(x.org),
 }));
 
 // --- achievements (active only) with skills + metrics ---

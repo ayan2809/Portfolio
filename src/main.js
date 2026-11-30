@@ -321,6 +321,7 @@ const initTerminal = () => {
     linkedin: 'https://www.linkedin.com/in/ayan-sadhukhan/',
     leetcode: 'https://leetcode.com/eZZoP/',
     daybook: 'https://d2u2cnea4n3vkc.cloudfront.net',
+    drishti: '/drishti/',
     email: 'mailto:ayansadhukhan28@gmail.com',
   };
 
@@ -481,6 +482,35 @@ const initTerminal = () => {
   closeBtn?.addEventListener('click', close);
 };
 
+// ---------- YouTube facades (case-study pages) ----------
+// Each video is rendered as a thumbnail link to YouTube. On a plain click, swap it for the
+// privacy-enhanced player so only the videos a visitor actually plays load an iframe.
+const initVideos = () => {
+  const links = document.querySelectorAll('a.yt[data-yt]');
+  if (!links.length) return;
+  links.forEach((a) => a.addEventListener('click', (e) => {
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const id = a.dataset.yt;
+    if (!/^[\w-]{11}$/.test(id)) return;
+    e.preventDefault();
+    const frame = a.querySelector('.yt-frame');
+    if (!frame) return;
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+    iframe.title = a.dataset.title || 'YouTube video';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    // Keep the player, drop the link around it so clicks reach YouTube's controls.
+    const box = document.createElement('div');
+    box.className = `${a.className} is-playing`;
+    frame.replaceChildren(iframe);
+    box.append(...a.childNodes);
+    a.replaceWith(box);
+    iframe.focus();
+  }));
+};
+
 const init = () => {
   initTheme();
   initNav();
@@ -489,6 +519,7 @@ const init = () => {
   initCopyEmail();
   initTerminal();
   initGitHubRepos();
+  initVideos();
 };
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

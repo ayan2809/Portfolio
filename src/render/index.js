@@ -10,17 +10,17 @@ import {
 
 const vaultPath = fileURLToPath(new URL('../data/vault.json', import.meta.url));
 
-// ---------- helpers ----------
-const esc = (s) => String(s ?? '')
+// ---------- helpers (also used by src/render/drishti.js) ----------
+export const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const month = (ym) => {
+export const month = (ym) => {
   if (!ym) return '';
   const [y, m] = ym.split('-');
   return m ? `${MONTHS[Number(m) - 1]} ${y}` : y;
 };
-const range = (start, end) => {
+export const range = (start, end) => {
   if (!start && !end) return '';
   if (!start) return month(end);
   const s = month(start);
@@ -45,12 +45,12 @@ const withUnit = (v, unit) => {
   return UNIT_TIGHT.has(unit) ? `${v}${unit === 'x' ? '×' : ` ${unit}`}` : `${v} ${unit}`;
 };
 
-const icon = {
+export const icon = {
   arrow: '<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>',
   play: '<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
 };
 
-const extLink = (href, label, cls = 'link') =>
+export const extLink = (href, label, cls = 'link') =>
   `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}${icon.arrow}</a>`;
 
 // ---------- data access ----------
@@ -111,11 +111,11 @@ function receipt(a, proj, index, total) {
       </article>`;
 }
 
-function figure(f, cls = 'figure') {
+export function figure(f, cls = 'figure') {
   return `<div class="${cls}" data-ach="${f.a}"><span class="figure-v">${esc(f.v)}</span><span class="figure-l">${esc(f.l)}</span></div>`;
 }
 
-function chips(list, cls = 'chips') {
+export function chips(list, cls = 'chips') {
   return `<ul class="${cls}" role="list">${list.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>`;
 }
 
@@ -155,6 +155,7 @@ function caseStudy(c, { vault, proj }) {
         <div class="case-body">
           ${bulletList(items)}
           ${chips(topSkills(items))}
+          ${c.page || c.video ? `<div class="feature-cta case-cta">${c.page ? `<a class="btn btn-primary" href="${esc(c.page.href)}">${esc(c.page.label)}</a>` : ''}${c.video ? `<a class="btn btn-ghost" href="${esc(c.video.href)}" target="_blank" rel="noopener">${icon.play}${esc(c.video.label)}</a>` : ''}</div>` : ''}
         </div>
       </article>`;
 }

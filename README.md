@@ -33,9 +33,10 @@ so building does not need the vault.
 | `src/data/vault.json` | The export (committed). |
 | `src/data/site.js` | Curation only: which achievements go in the hero and the case studies, the key figures (each tied to an achievement id), Daybook, Resume as Code, project links, skill-group order and badge images. The build fails if it references an achievement that isn't active in the vault. |
 | `src/render/index.js` | Fills the `<!--@slot-->` and `{{token}}` placeholders in `index.html` with HTML. It runs in Node through the Vite plugin in `vite.config.js`, so the shipped page works without JavaScript and is indexable. |
-| `src/main.js` | Progressive enhancement: theme, mobile nav, reveal on scroll, the hero "receipt" carousel, live GitHub repos (with a static fallback), copy-email, and the terminal. |
+| `drishti/index.html`, `src/data/drishti.js`, `src/render/drishti.js` | The Drishti case study at `/drishti/`: how the circuit grader works, with its 19-part YouTube series. Drishti's code belongs to Lend A Hand India and is private, so the sync drops its URL and the renderer refuses to build if a repository link appears on the page. |
+| `src/main.js` | Progressive enhancement: theme, mobile nav, reveal on scroll, the hero "receipt" carousel, live GitHub repos (with a static fallback), copy-email, click-to-play YouTube embeds, and the terminal. |
 | `src/styles/main.css` | Design tokens on `:root` with a dark theme under `[data-theme='dark']`, and an editorial layout: Instrument Serif, Inter and JetBrains Mono. |
-| `scripts/deploy.sh` | Uploads hashed assets as `immutable`, media for 1 day and `index.html` as `no-cache`, deletes stale files, invalidates CloudFront, waits, and smoke-checks the URL. It also refuses to deploy if the phone number is in `dist/`. |
+| `scripts/deploy.sh` | Uploads hashed assets as `immutable`, media for 1 day and every HTML page as `no-cache`, deletes stale files, invalidates CloudFront, waits, and smoke-checks the URL. It also refuses to deploy if the phone number is in `dist/`. |
 
 ## The terminal
 
