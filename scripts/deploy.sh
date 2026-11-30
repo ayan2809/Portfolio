@@ -37,6 +37,13 @@ aws s3 cp dist/ "s3://$BUCKET/" --recursive --exclude "*" \
   --include "favicon.svg" --include "og-image.png" --include "robots.txt" \
   --cache-control "public, max-age=86400" --only-show-errors
 
+echo "→ Uploading resume and contact card (always revalidate)"
+aws s3 cp dist/ "s3://$BUCKET/" --recursive --exclude "*" --include "*.pdf" \
+  --content-type "application/pdf" --cache-control "no-cache" --only-show-errors
+aws s3 cp dist/ "s3://$BUCKET/" --recursive --exclude "*" --include "*.vcf" \
+  --content-type "text/vcard; charset=utf-8" --content-disposition 'attachment; filename="ayan-sadhukhan.vcf"' \
+  --cache-control "no-cache" --only-show-errors
+
 echo "→ Uploading HTML pages (always revalidate)"
 aws s3 cp dist/ "s3://$BUCKET/" --recursive --exclude "*" --include "*.html" \
   --content-type "text/html; charset=utf-8" --cache-control "no-cache" --only-show-errors
